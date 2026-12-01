@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+# Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 16a4767f-1c33-4c6a-8ed2-4b2d810d1f93]
 """Export the Flask server's SQLite data as SQL for D1.
 
     python3 scripts/export-sqlite.py ../server/data/access.db > export.sql
